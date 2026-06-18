@@ -221,6 +221,18 @@ footer p {
   text-align: center;
 }
 
+.rtl-mode {
+  direction: rtl;
+}
+
+.rtl-mode .sub-body div p {
+  text-align: right;
+}
+
+.intel-footer {
+  background: linear-gradient(to left, #0068b5, #003d66);
+}
+
 @media (max-width: 840px) {
   header {
     padding: 1.5rem 1rem 2rem;
